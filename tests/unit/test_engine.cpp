@@ -178,6 +178,14 @@ TEST_CASE("Filtering writes a valid PCAP with complete connections removed (two-
     AnalysisResult r1 = analyze(test::fixture("basic_dpi.pcap"), 1, out1, rules);
     AnalysisResult r4 = analyze(test::fixture("basic_dpi.pcap"), 4, out4, rules);
     CHECK(r1.two_pass);
+
+    // Analysis without an output file must report exactly what an export would remove.
+    AnalysisResult r0 = analyze(test::fixture("basic_dpi.pcap"), 2, "", rules);
+    CHECK(r0.two_pass);
+    CHECK(r0.stats.excluded_packets == r1.stats.excluded_packets);
+    CHECK(r0.stats.retained_packets == r1.stats.retained_packets);
+    CHECK(r0.filter_stats.per_rule.size() == r1.filter_stats.per_rule.size());
+    for (std::size_t i = 0; i < r0.filter_stats.per_rule.size(); ++i) CHECK(r0.filter_stats.per_rule[i].packets == r1.filter_stats.per_rule[i].packets);
     CHECK(r1.output_packets == r4.output_packets);
     CHECK(readAll(out1) == readAll(out4));
     CHECK(r1.stats.excluded_packets == r1.stats.packets - r1.output_packets);

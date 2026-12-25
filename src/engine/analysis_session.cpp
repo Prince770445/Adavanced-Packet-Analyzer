@@ -144,8 +144,10 @@ Result<AnalysisResult> AnalysisSession::run() {
     const unsigned threads = resolveThreads(options_.threads);
     result.threads_used = threads;
     RuleEngine probe_engine(options_.rules);
+    // The number of passes depends only on the rules, never on whether a file is written: statistics shown
+    // by `analyze` and by the GUI must match what `filter` / the export would remove.
     bool two_pass = false;
-    if (!options_.output_path.empty() && !probe_engine.empty()) {
+    if (!probe_engine.empty()) {
         if (options_.filter_mode == FilterMode::TwoPass) two_pass = true;
         else if (options_.filter_mode == FilterMode::Auto) two_pass = probe_engine.hasFlowLevelConditions();
     }

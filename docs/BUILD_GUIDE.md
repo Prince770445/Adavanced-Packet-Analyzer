@@ -79,7 +79,7 @@ build/<preset>/bin/apa_bench build/bench/bench_1m.pcap --threads 1,2,4,8 --repea
 python scripts/package_windows.py --build build/mingw-release --out dist --zip
 ```
 
-Creates `dist/AdvancedPacketAnalyzer-2.0.0-win64/` with both executables, the Qt
+Creates `dist/AdvancedPacketAnalyzer-2.0.1-win64/` with both executables, the Qt
 plugins (`windeployqt`), every DLL dependency resolved from the PE import
 tables, `config/`, `samples/`, `docs/`, licences, and runs both executables with
 a minimal `PATH` to prove the package is self-contained (the GUI check runs

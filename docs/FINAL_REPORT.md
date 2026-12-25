@@ -1,6 +1,6 @@
 # Final report - improvements over the original implementation
 
-Project: Advanced Packet Analyzer, version 2.0.0 (complete rebuild)
+Project: Advanced Packet Analyzer, version 2.0.1 (complete rebuild; 2.0.0 + consistency fix, see CHANGELOG.md)
 Original: `Adavanced-Packet-Analyzer` prototype (Prince Goyal, Feb-Jun 2026), audited
 in `AUDIT_REPORT.md`; plan in `PHASE1_PLAN.md`.
 Date: 2026-12-18. Development/test platform: Windows 11, MSYS2 UCRT64 GCC 16.2,
@@ -26,7 +26,7 @@ documentation, versus ≈5 300 lines of C++ in the original, about half of
 which was never built) organised
 as a library (`apa_core`) with ten modules, a command-line tool, a Qt 6
 graphical application, an automated test system (6 CTest suites, 49 unit test
-cases / 10 012 assertions, 57 CLI checks, 21 regression goldens, fuzzing, GUI
+cases / 10 020 assertions, 57 CLI checks, 21 regression goldens, fuzzing, GUI
 self-test), measured benchmarks and 16 documents. All 39 defects recorded in
 the audit are resolved or explicitly documented as limitations (§3).
 
@@ -155,7 +155,7 @@ render its `AnalysisResult`.
 |---|---|
 | Release build (`mingw-release`, GCC 16.2, `-Wall -Wextra -Wpedantic -Wconversion ... -Werror`) | clean |
 | Debug build with `_GLIBCXX_ASSERTIONS` (bounds-checked containers) | clean; `ctest` 5/5 (unit, fixtures, CLI, goldens, fuzz smoke; the GUI is not built in that configuration) |
-| `ctest` (release) | 6/6 suites: `gui_smoke`, `unit_tests` (49 cases, 10 012 assertions), `fixtures_are_deterministic`, `cli_integration` (57 checks), `regression_goldens` (21 fixtures), `fuzz_parsers_smoke` |
+| `ctest` (release) | 6/6 suites: `gui_smoke`, `unit_tests` (49 cases, 10 020 assertions), `fixtures_are_deterministic`, `cli_integration` (57 checks), `regression_goldens` (21 fixtures), `fuzz_parsers_smoke` |
 | Fuzzing (debug build) | 3 × 1 000 000 mutated inputs through all parsers, flow tracker and classifier: no crash, no assertion |
 | Malformed inputs | 22 malformed packets, truncated/corrupt/garbage/empty files: warnings or clean error exits (exit code 3), never a crash |
 | Thread-count equivalence | fixtures: 1/2/4/8 threads identical (unit test); 1 M-packet file: JSON reports for 1/4/8 workers byte-identical except timing fields; filtered PCAP for 1 vs 4 threads byte-identical |
@@ -192,7 +192,7 @@ limited by the serial reader and ordered sink (Amdahl); the default is 4.
 | 8 | Multithreaded processing | `src/threading`, `src/engine/pipeline.hpp` |
 | 9 | Automated test suite | `tests/` (unit, integration, regression, fuzz, fixtures), `ctest` |
 | 10 | Benchmark results | `benchmarks/results/*.csv`, `docs/BENCHMARKS.md` |
-| 11 | Windows executable | `dist/AdvancedPacketAnalyzer-2.0.0-win64/` (79 files, 95 MB: both executables, Qt 6 runtime, config, samples, docs, licences) and `dist/AdvancedPacketAnalyzer-2.0.0-win64.zip` (37.5 MB), produced by `scripts/package_windows.py`; both executables verified to start with `PATH` limited to `System32` |
+| 11 | Windows executable | `dist/AdvancedPacketAnalyzer-2.0.1-win64/` (79 files, 95 MB: both executables, Qt 6 runtime, config, samples, docs, licences) and `dist/AdvancedPacketAnalyzer-2.0.1-win64.zip` (≈38 MB), produced by `scripts/package_windows.py`; both executables verified to start with `PATH` limited to `System32` |
 | 12 | Sample PCAP files | `samples/` (6 files) + `tests/fixtures/` (21 files) |
 | 13 | Technical documentation | `docs/` (13 requested documents + audit, plan, demo guide, this report) |
 | 14 | Installation / execution guide | `docs/WINDOWS_SETUP.md`, `docs/BUILD_GUIDE.md`, `docs/USER_GUIDE.md`, `RUN_ME_FIRST.txt` in the package |

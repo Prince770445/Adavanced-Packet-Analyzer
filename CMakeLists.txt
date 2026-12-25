@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.21)
 
 project(AdvancedPacketAnalyzer
-    VERSION 2.0.0
+    VERSION 2.0.1
     DESCRIPTION "Advanced Packet Analyzer - offline/live packet analysis with deep packet inspection"
     LANGUAGES CXX)
 

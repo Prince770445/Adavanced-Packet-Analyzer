@@ -5,7 +5,7 @@ needed) or build from source.
 
 ## A. Run the packaged build (5 minutes)
 
-1. Unzip `AdvancedPacketAnalyzer-2.0.0-win64.zip` anywhere (e.g. `C:\Tools\apa`).
+1. Unzip `AdvancedPacketAnalyzer-2.0.1-win64.zip` anywhere (e.g. `C:\Tools\apa`).
 2. Double-click `packet_analyzer_gui.exe` → **File → Open capture** → choose `samples\basic_dpi.pcap`.
 3. Command line: open *Windows Terminal* or *cmd* in that folder:
    ```
@@ -60,7 +60,7 @@ No installation, registry change or firewall change is performed; settings are s
 ## D. Checking the build
 
 ```
-packet_analyzer.exe version                       → Advanced Packet Analyzer 2.0.0
+packet_analyzer.exe version                       → Advanced Packet Analyzer 2.0.1
 packet_analyzer.exe analyze samples\basic_dpi.pcap → 311 packets, 35 flows, 18 applications
 packet_analyzer.exe interfaces                     → lists adapters, or explains that Npcap is missing
 ```

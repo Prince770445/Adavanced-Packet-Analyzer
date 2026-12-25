@@ -92,7 +92,8 @@ std::string renderTextSummary(const AnalysisResult& r, const ReportOptions& opti
             << (r.two_pass ? " [two-pass: whole connections]" : " [streaming]") << "\n";
         out << "Output file:      " << r.output_path << " (" << r.output_packets << " packets)\n";
     } else if (!r.filter_stats.per_rule.empty()) {
-        out << "Filtering:        " << s.retained_packets << " retained, " << s.excluded_packets << " excluded (no output file written)\n";
+        out << "Filtering:        " << s.retained_packets << " retained, " << s.excluded_packets << " excluded (" << formatBytes(s.excluded_bytes) << ")"
+            << (r.two_pass ? " [two-pass: whole connections]" : " [streaming]") << " - no output file written\n";
     }
     char tbuf[64];
     std::snprintf(tbuf, sizeof tbuf, "%.3f s", r.elapsed_seconds);

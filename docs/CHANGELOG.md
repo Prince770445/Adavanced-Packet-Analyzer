@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.1 - consistency fix (2026-12-25)
+
+### Fixed
+* Filtering statistics no longer depend on whether an output file is written: `analyze`, the GUI dashboard/packet list and `filter`/export now all use the same pass strategy (two passes when rules depend on flow evidence), so "excluded" counts match the exported file exactly (previously 13 vs 16 packets for *block YouTube* on the sample). Covered by a new unit-test check.
+* Text report: the rule table no longer overflows with long rule names; the filtering line shows the mode even when no file is written.
+* Windows package: Qt network modules/plugins are no longer deployed (the application has no network code); the offscreen platform plugin is included so `packet_analyzer_gui --self-test` runs headless from the package.
+
 ## 2.0.0 - complete rebuild (2026-12-18)
 
 Ground-up reimplementation of the original "Advanced Packet Analyzer (DPI Engine)" prototype (see `AUDIT_REPORT.md` for the problems found in it and `FINAL_REPORT.md` for the comparison).
@@ -16,7 +23,7 @@ Ground-up reimplementation of the original "Advanced Packet Analyzer (DPI Engine
 * Qt 6 GUI: dashboard, packet explorer with search/sort/inspector (layers, hex, warnings, rule explanation), flow explorer, application monitor, analytics charts, rule manager with validating editor, settings, dark/light themes, live capture controls, exports with overwrite confirmation and privacy notices, `--self-test` mode.
 * Command-line tool with sub-commands and the legacy syntax, exit codes, progress display, Ctrl+C cancellation.
 * Live capture through the libpcap API loaded at run time (Npcap/libpcap), interface listing, BPF filters, duration/packet limits, pause/resume, saving to PCAP.
-* Test system: deterministic fixture generator with valid checksums and 22 documented malformed cases, 49 doctest cases (10 012 assertions), CLI integration tests, regression goldens, fuzz harness (libFuzzer-compatible + built-in driver), GUI smoke test, independent Python PCAP validator, optional TShark cross-check.
+* Test system: deterministic fixture generator with valid checksums and 22 documented malformed cases, 49 doctest cases (10 020 assertions), CLI integration tests, regression goldens, fuzz harness (libFuzzer-compatible + built-in driver), GUI smoke test, independent Python PCAP validator, optional TShark cross-check.
 * Benchmarks with measured results; Windows packaging script producing a self-contained folder/zip.
 * Documentation set (17 documents: the 13 requested guides plus the audit report, the phase-1 plan, the academic demonstration/viva guide and the final report).
 

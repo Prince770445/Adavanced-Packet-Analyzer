@@ -112,7 +112,7 @@ def main() -> int:
     ap.add_argument("--build", default="build/mingw-release")
     ap.add_argument("--out", default="dist")
     ap.add_argument("--qt-bin", default="C:/msys64/ucrt64/bin")
-    ap.add_argument("--version", default="2.0.0")
+    ap.add_argument("--version", default="2.0.1")
     ap.add_argument("--zip", action="store_true")
     args = ap.parse_args()
 

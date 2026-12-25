@@ -228,7 +228,7 @@ Start `packet_analyzer_gui.exe`, *File → Open capture*, choose
 ctest --preset mingw-release
 ```
 
-Six suites: unit tests (49 cases, 10 012 assertions), fixture determinism,
+Six suites: unit tests (49 cases, 10 020 assertions), fixture determinism,
 57 CLI integration checks, 21 regression goldens, fuzz smoke (20 000 mutated
 inputs), GUI self-test (7 pages + exports). Show `docs/BENCHMARKS.md`:
 1.13 s single-threaded vs 0.60 s with 4 workers for 1 M packets
