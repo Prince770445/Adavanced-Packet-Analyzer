@@ -1,0 +1,9 @@
+# Normalise line endings in the repository (LF); binaries are never converted.
+* text=auto
+*.pcap binary
+*.pcapng binary
+*.png binary
+*.ico binary
+*.zip binary
+*.bat text eol=crlf
+*.cmd text eol=crlf

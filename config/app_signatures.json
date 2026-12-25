@@ -1,0 +1,616 @@
+{
+  "version": 1,
+  "description": "Application signatures for Advanced Packet Analyzer. A hostname (TLS SNI, HTTP Host, QUIC SNI or DNS query) matches an entry when it equals one of the domains or ends with '.' + domain (DNS label boundary). The longest matching domain across all applications wins. user_agents are case-insensitive substrings of the HTTP User-Agent header and only ever produce an 'inferred' classification. tcp_ports/udp_ports are hints that produce 'inferred' results and are never combined with IP addresses alone.",
+  "applications": [
+    {
+      "name": "Google",
+      "category": "Search / Web services",
+      "domains": [
+        "google.com",
+        "googleapis.com",
+        "gstatic.com",
+        "googleusercontent.com",
+        "google-analytics.com",
+        "googletagmanager.com",
+        "googlesyndication.com",
+        "googleadservices.com",
+        "doubleclick.net",
+        "gvt1.com",
+        "gvt2.com",
+        "ggpht.com",
+        "g.co",
+        "goo.gl",
+        "withgoogle.com",
+        "android.com",
+        "gmail.com",
+        "googlemail.com",
+        "google.co.in",
+        "google.co.uk",
+        "google.de",
+        "google.fr",
+        "google.ca",
+        "google.com.au",
+        "google.co.jp",
+        "googletagservices.com",
+        "recaptcha.net",
+        "googlezip.net",
+        "1e100.net",
+        "googleapis.cn",
+        "firebaseio.com",
+        "crashlytics.com",
+        "app-measurement.com"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "category": "Video streaming",
+      "domains": [
+        "youtube.com",
+        "youtu.be",
+        "ytimg.com",
+        "googlevideo.com",
+        "youtube-nocookie.com",
+        "yt3.ggpht.com",
+        "youtubei.googleapis.com",
+        "youtubekids.com",
+        "ytstatic.com",
+        "yt.be"
+      ],
+      "user_agents": [
+        "com.google.android.youtube"
+      ]
+    },
+    {
+      "name": "Facebook",
+      "category": "Social network",
+      "domains": [
+        "facebook.com",
+        "fb.com",
+        "fbcdn.net",
+        "facebook.net",
+        "fbsbx.com",
+        "messenger.com",
+        "meta.com",
+        "fb.me",
+        "m.me",
+        "fbcdn.com",
+        "facebookcorewwwi.onion",
+        "fbpigeon.com"
+      ],
+      "user_agents": [
+        "fban/",
+        "fbav/"
+      ]
+    },
+    {
+      "name": "Instagram",
+      "category": "Social network",
+      "domains": [
+        "instagram.com",
+        "cdninstagram.com",
+        "ig.me",
+        "instagr.am"
+      ],
+      "user_agents": [
+        "instagram"
+      ]
+    },
+    {
+      "name": "WhatsApp",
+      "category": "Messaging",
+      "domains": [
+        "whatsapp.com",
+        "whatsapp.net",
+        "wa.me",
+        "whatsapp.biz"
+      ],
+      "user_agents": [
+        "whatsapp"
+      ]
+    },
+    {
+      "name": "Telegram",
+      "category": "Messaging",
+      "domains": [
+        "telegram.org",
+        "t.me",
+        "telegram.me",
+        "telesco.pe",
+        "tdesktop.com",
+        "telegram.dog",
+        "telegra.ph"
+      ],
+      "user_agents": [
+        "telegram"
+      ]
+    },
+    {
+      "name": "Discord",
+      "category": "Messaging / Voice chat",
+      "domains": [
+        "discord.com",
+        "discordapp.com",
+        "discord.gg",
+        "discordapp.net",
+        "discord.media",
+        "discordcdn.com",
+        "discordstatus.com"
+      ],
+      "user_agents": [
+        "discord"
+      ]
+    },
+    {
+      "name": "Netflix",
+      "category": "Video streaming",
+      "domains": [
+        "netflix.com",
+        "nflxvideo.net",
+        "nflximg.net",
+        "nflxext.com",
+        "nflxso.net",
+        "netflix.net",
+        "nflximg.com",
+        "nflxsearch.net"
+      ]
+    },
+    {
+      "name": "Spotify",
+      "category": "Music streaming",
+      "domains": [
+        "spotify.com",
+        "scdn.co",
+        "spotifycdn.com",
+        "spotifycdn.net",
+        "pscdn.co",
+        "spotify.design"
+      ],
+      "user_agents": [
+        "spotify"
+      ]
+    },
+    {
+      "name": "Amazon",
+      "category": "Shopping",
+      "domains": [
+        "amazon.com",
+        "amazon.in",
+        "amazon.co.uk",
+        "amazon.de",
+        "amazon.ca",
+        "amazon.co.jp",
+        "amazon.fr",
+        "amazon.it",
+        "amazon.es",
+        "amazon.com.au",
+        "amazon.com.br",
+        "amazon.com.mx",
+        "amazon.nl",
+        "amazon.se",
+        "amazon.sg",
+        "amazon.ae",
+        "media-amazon.com",
+        "ssl-images-amazon.com",
+        "images-amazon.com",
+        "amazon-adsystem.com",
+        "amazonpay.com",
+        "amazon.dev"
+      ]
+    },
+    {
+      "name": "Amazon Prime Video",
+      "category": "Video streaming",
+      "domains": [
+        "primevideo.com",
+        "aiv-cdn.net",
+        "aiv-delivery.net",
+        "pv-cdn.net"
+      ]
+    },
+    {
+      "name": "Amazon Web Services",
+      "category": "Cloud infrastructure",
+      "domains": [
+        "amazonaws.com",
+        "cloudfront.net",
+        "awsstatic.com",
+        "aws.amazon.com",
+        "amazontrust.com",
+        "awsglobalaccelerator.com"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "category": "Software development",
+      "domains": [
+        "github.com",
+        "githubusercontent.com",
+        "github.io",
+        "githubassets.com",
+        "githubapp.com",
+        "git.io",
+        "ghcr.io",
+        "github.dev",
+        "githubstatus.com",
+        "githubcopilot.com"
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "category": "Software / Cloud services",
+      "domains": [
+        "microsoft.com",
+        "microsoftonline.com",
+        "live.com",
+        "office.com",
+        "office365.com",
+        "office.net",
+        "outlook.com",
+        "msn.com",
+        "bing.com",
+        "windows.com",
+        "windowsupdate.com",
+        "azure.com",
+        "azureedge.net",
+        "msftconnecttest.com",
+        "msecnd.net",
+        "sharepoint.com",
+        "onedrive.com",
+        "skype.com",
+        "xbox.com",
+        "visualstudio.com",
+        "msauth.net",
+        "msftauth.net",
+        "hotmail.com",
+        "windows.net",
+        "azure.net",
+        "msedge.net",
+        "microsoftstore.com",
+        "s-microsoft.com",
+        "microsoft.net",
+        "msftncsi.com",
+        "trafficmanager.net",
+        "vsassets.io",
+        "nuget.org",
+        "1drv.ms",
+        "aka.ms",
+        "xboxlive.com",
+        "mojang.com",
+        "minecraft.net",
+        "copilot.microsoft.com"
+      ]
+    },
+    {
+      "name": "Apple",
+      "category": "Software / Cloud services",
+      "domains": [
+        "apple.com",
+        "icloud.com",
+        "mzstatic.com",
+        "apple-dns.net",
+        "aaplimg.com",
+        "itunes.com",
+        "icloud-content.com",
+        "apple.news",
+        "cdn-apple.com",
+        "apple-cloudkit.com",
+        "apple-mapkit.com",
+        "me.com",
+        "mac.com",
+        "appstore.com",
+        "itunes.apple.com",
+        "apple-livephotoskit.com",
+        "icloud.net"
+      ]
+    },
+    {
+      "name": "TikTok",
+      "category": "Short video",
+      "domains": [
+        "tiktok.com",
+        "tiktokcdn.com",
+        "tiktokv.com",
+        "tiktokcdn-us.com",
+        "musical.ly",
+        "byteoversea.com",
+        "ibytedtos.com",
+        "bytedance.com",
+        "tiktokv.us",
+        "ttwstatic.com",
+        "tiktokstatic.com",
+        "isnssdk.com",
+        "muscdn.com",
+        "tiktokcdn-eu.com",
+        "byteoversea.net",
+        "bytecdn.cn",
+        "ibyteimg.com"
+      ],
+      "user_agents": [
+        "tiktok",
+        "musical_ly",
+        "bytedance"
+      ]
+    },
+    {
+      "name": "Zoom",
+      "category": "Video conferencing",
+      "domains": [
+        "zoom.us",
+        "zoom.com",
+        "zoomgov.com",
+        "zoomcdn.com"
+      ],
+      "user_agents": [
+        "zoom"
+      ]
+    },
+    {
+      "name": "X (Twitter)",
+      "category": "Social network",
+      "domains": [
+        "x.com",
+        "twitter.com",
+        "twimg.com",
+        "t.co",
+        "twttr.com",
+        "periscope.tv",
+        "pscp.tv",
+        "tweetdeck.com",
+        "ads-twitter.com",
+        "xai.com"
+      ]
+    },
+    {
+      "name": "Cloudflare",
+      "category": "CDN / DNS infrastructure",
+      "domains": [
+        "cloudflare.com",
+        "cloudflare-dns.com",
+        "cloudflareinsights.com",
+        "cloudflare.net",
+        "one.one.one.one",
+        "cloudflarestream.com",
+        "cloudflareaccess.com",
+        "cloudflarestatus.com",
+        "cf-ipfs.com",
+        "workers.dev",
+        "pages.dev",
+        "cloudflare-ipfs.com"
+      ]
+    },
+    {
+      "name": "Reddit",
+      "category": "Social network",
+      "domains": [
+        "reddit.com",
+        "redd.it",
+        "redditmedia.com",
+        "redditstatic.com"
+      ]
+    },
+    {
+      "name": "LinkedIn",
+      "category": "Social network",
+      "domains": [
+        "linkedin.com",
+        "licdn.com",
+        "lnkd.in"
+      ]
+    },
+    {
+      "name": "Twitch",
+      "category": "Live streaming",
+      "domains": [
+        "twitch.tv",
+        "ttvnw.net",
+        "jtvnw.net",
+        "twitchcdn.net",
+        "twitchsvc.net"
+      ]
+    },
+    {
+      "name": "Wikipedia",
+      "category": "Reference",
+      "domains": [
+        "wikipedia.org",
+        "wikimedia.org",
+        "wiktionary.org",
+        "wikidata.org",
+        "mediawiki.org",
+        "wikibooks.org",
+        "wikiquote.org"
+      ]
+    },
+    {
+      "name": "Snapchat",
+      "category": "Messaging",
+      "domains": [
+        "snapchat.com",
+        "snap.com",
+        "sc-cdn.net",
+        "snap-dev.net",
+        "snapkit.com",
+        "sc-gw.com"
+      ]
+    },
+    {
+      "name": "Pinterest",
+      "category": "Social network",
+      "domains": [
+        "pinterest.com",
+        "pinimg.com",
+        "pin.it"
+      ]
+    },
+    {
+      "name": "Dropbox",
+      "category": "Cloud storage",
+      "domains": [
+        "dropbox.com",
+        "dropboxusercontent.com",
+        "dropboxstatic.com",
+        "dropboxapi.com",
+        "dropbox-dns.com"
+      ]
+    },
+    {
+      "name": "Slack",
+      "category": "Team messaging",
+      "domains": [
+        "slack.com",
+        "slack-edge.com",
+        "slack-msgs.com",
+        "slack-imgs.com",
+        "slack-files.com",
+        "slack-redir.net"
+      ]
+    },
+    {
+      "name": "Steam",
+      "category": "Gaming",
+      "domains": [
+        "steampowered.com",
+        "steamcommunity.com",
+        "steamstatic.com",
+        "steamcontent.com",
+        "steamserver.net",
+        "steamusercontent.com",
+        "steamgames.com",
+        "valvesoftware.com"
+      ],
+      "user_agents": [
+        "valve/steam"
+      ]
+    },
+    {
+      "name": "Mozilla Firefox",
+      "category": "Browser services",
+      "domains": [
+        "mozilla.org",
+        "mozilla.com",
+        "mozilla.net",
+        "firefox.com",
+        "mozaws.net",
+        "mozgcp.net"
+      ]
+    },
+    {
+      "name": "Yahoo",
+      "category": "Web portal",
+      "domains": [
+        "yahoo.com",
+        "yimg.com",
+        "yahoo.net",
+        "yahooapis.com",
+        "yahoodns.net"
+      ]
+    },
+    {
+      "name": "Signal",
+      "category": "Messaging",
+      "domains": [
+        "signal.org",
+        "whispersystems.org",
+        "signal.art"
+      ],
+      "user_agents": [
+        "signal-"
+      ]
+    },
+    {
+      "name": "Ubuntu / Canonical",
+      "category": "Software updates",
+      "domains": [
+        "ubuntu.com",
+        "canonical.com",
+        "launchpad.net",
+        "snapcraft.io"
+      ]
+    },
+    {
+      "name": "Akamai",
+      "category": "CDN infrastructure",
+      "domains": [
+        "akamai.net",
+        "akamaized.net",
+        "akamaihd.net",
+        "akamaiedge.net",
+        "edgesuite.net",
+        "edgekey.net",
+        "akadns.net",
+        "akamaitechnologies.com",
+        "akamai.com"
+      ]
+    },
+    {
+      "name": "Fastly",
+      "category": "CDN infrastructure",
+      "domains": [
+        "fastly.net",
+        "fastlylb.net",
+        "fastly.com"
+      ]
+    },
+    {
+      "name": "Adobe",
+      "category": "Creative software",
+      "domains": [
+        "adobe.com",
+        "adobe.io",
+        "typekit.net",
+        "adobedtm.com",
+        "adobelogin.com",
+        "adobess.com",
+        "demdex.net",
+        "omtrdc.net"
+      ]
+    },
+    {
+      "name": "Disney+",
+      "category": "Video streaming",
+      "domains": [
+        "disneyplus.com",
+        "disney-plus.net",
+        "bamgrid.com",
+        "dssott.com",
+        "disney.com"
+      ]
+    },
+    {
+      "name": "JioHotstar",
+      "category": "Video streaming",
+      "domains": [
+        "hotstar.com",
+        "hotstarext.com",
+        "jiocinema.com",
+        "jiohotstar.com",
+        "hotstar.net"
+      ]
+    },
+    {
+      "name": "SoundCloud",
+      "category": "Music streaming",
+      "domains": [
+        "soundcloud.com",
+        "sndcdn.com"
+      ]
+    },
+    {
+      "name": "NTP Pool",
+      "category": "Time synchronisation",
+      "domains": [
+        "pool.ntp.org",
+        "ntp.org"
+      ]
+    },
+    {
+      "name": "Example / Test",
+      "category": "Documentation examples",
+      "domains": [
+        "example.com",
+        "example.org",
+        "example.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+add_executable(apa_bench bench_main.cpp)
+target_link_libraries(apa_bench PRIVATE apa::core)
+if(WIN32)
+    target_link_libraries(apa_bench PRIVATE psapi)
+endif()
+apa_set_warnings(apa_bench)
+apa_set_static_runtime(apa_bench)
+set_target_properties(apa_bench PROPERTIES RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bin")

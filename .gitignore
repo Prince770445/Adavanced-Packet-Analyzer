@@ -1,0 +1,8 @@
+build/
+dist/
+*.user
+*.swp
+__pycache__/
+.vs/
+.vscode/
+*.log

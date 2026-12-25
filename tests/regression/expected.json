@@ -1,0 +1,4535 @@
+{
+ "basic_dpi.pcap": {
+  "applications": {
+   "Amazon": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Apple": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Cloudflare": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Discord": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Example / Test": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 12
+   },
+   "Facebook": {
+    "confirmed": 1,
+    "flows": 3,
+    "inferred": 2,
+    "packets": 30
+   },
+   "GitHub": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Google": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Instagram": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Microsoft": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Netflix": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Spotify": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Telegram": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "TikTok": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "WhatsApp": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "X (Twitter)": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "YouTube": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Zoom": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "unknown": {
+    "confirmed": 0,
+    "flows": 8,
+    "inferred": 0,
+    "packets": 33
+   }
+  },
+  "bytes": 46386,
+  "dns_queries": 8,
+  "dns_responses": 8,
+  "exit_code": 0,
+  "flows": 35,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    52466,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    55686,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "YouTube",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    58994,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Facebook",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    54108,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Instagram",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    62796,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "X (Twitter)",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    54549,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Amazon",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    61848,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Netflix",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    58915,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Example / Test",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    60321,
+    "142.250.185.206",
+    443,
+    "TLS",
+    "Google",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49617,
+    "142.250.185.110",
+    443,
+    "TLS",
+    "YouTube",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    54254,
+    "157.240.1.35",
+    443,
+    "TLS",
+    "Facebook",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    56630,
+    "157.240.1.174",
+    443,
+    "TLS",
+    "Instagram",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    59485,
+    "104.244.42.65",
+    443,
+    "TLS",
+    "X (Twitter)",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49657,
+    "52.94.236.248",
+    443,
+    "TLS",
+    "Amazon",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    53818,
+    "23.52.167.61",
+    443,
+    "TLS",
+    "Netflix",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52573,
+    "140.82.114.4",
+    443,
+    "TLS",
+    "GitHub",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    63397,
+    "104.16.85.20",
+    443,
+    "TLS",
+    "Discord",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    63198,
+    "35.186.224.25",
+    443,
+    "TLS",
+    "Zoom",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52199,
+    "35.186.227.140",
+    443,
+    "TLS",
+    "Telegram",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    64743,
+    "99.86.0.100",
+    443,
+    "TLS",
+    "TikTok",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    57808,
+    "35.186.224.47",
+    443,
+    "TLS",
+    "Spotify",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52035,
+    "192.0.78.24",
+    443,
+    "TLS",
+    "Cloudflare",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    51907,
+    "13.107.42.14",
+    443,
+    "TLS",
+    "Microsoft",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49226,
+    "17.253.144.10",
+    443,
+    "TLS",
+    "Apple",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    59815,
+    "157.240.22.54",
+    443,
+    "TLS",
+    "WhatsApp",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    60122,
+    "203.0.113.77",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    53531,
+    "157.240.1.35",
+    443,
+    "TLS",
+    "Facebook",
+    "inferred",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49627,
+    "93.184.216.34",
+    80,
+    "HTTP",
+    "Example / Test",
+    "confirmed",
+    "CLOSED",
+    6,
+    4
+   ],
+   [
+    "192.168.1.100",
+    59358,
+    "185.199.108.153",
+    80,
+    "HTTP",
+    "",
+    "unknown",
+    "CLOSED",
+    6,
+    4
+   ],
+   [
+    "192.168.1.50",
+    65481,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    61590,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    59041,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    62348,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    62659,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    4660,
+    "1.1.1.1",
+    4660,
+    "Unknown",
+    "",
+    "unknown",
+    "-",
+    1,
+    1
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 311,
+  "packets_with_warnings": 0,
+  "protocols": {
+   "ARP": 2,
+   "DNS": 16,
+   "HTTP": 20,
+   "ICMP": 2,
+   "TLS": 271
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 19,
+  "tls_encrypted_client_hello": 1,
+  "truncated_packets": 0,
+  "unique_addresses": 25,
+  "warnings": {}
+ },
+ "basic_dpi.pcapng": {
+  "applications": {
+   "Amazon": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Apple": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Cloudflare": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Discord": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Example / Test": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 12
+   },
+   "Facebook": {
+    "confirmed": 1,
+    "flows": 3,
+    "inferred": 2,
+    "packets": 30
+   },
+   "GitHub": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Google": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Instagram": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Microsoft": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Netflix": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Spotify": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Telegram": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "TikTok": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "WhatsApp": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "X (Twitter)": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "YouTube": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Zoom": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "unknown": {
+    "confirmed": 0,
+    "flows": 9,
+    "inferred": 0,
+    "packets": 34
+   }
+  },
+  "bytes": 46436,
+  "dns_queries": 8,
+  "dns_responses": 8,
+  "exit_code": 0,
+  "flows": 36,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    52466,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    55686,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "YouTube",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    58994,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Facebook",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    54108,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Instagram",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    62796,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "X (Twitter)",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    54549,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Amazon",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    61848,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Netflix",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    58915,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Example / Test",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    60321,
+    "142.250.185.206",
+    443,
+    "TLS",
+    "Google",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49617,
+    "142.250.185.110",
+    443,
+    "TLS",
+    "YouTube",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    54254,
+    "157.240.1.35",
+    443,
+    "TLS",
+    "Facebook",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    56630,
+    "157.240.1.174",
+    443,
+    "TLS",
+    "Instagram",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    59485,
+    "104.244.42.65",
+    443,
+    "TLS",
+    "X (Twitter)",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49657,
+    "52.94.236.248",
+    443,
+    "TLS",
+    "Amazon",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    53818,
+    "23.52.167.61",
+    443,
+    "TLS",
+    "Netflix",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52573,
+    "140.82.114.4",
+    443,
+    "TLS",
+    "GitHub",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    63397,
+    "104.16.85.20",
+    443,
+    "TLS",
+    "Discord",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    63198,
+    "35.186.224.25",
+    443,
+    "TLS",
+    "Zoom",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52199,
+    "35.186.227.140",
+    443,
+    "TLS",
+    "Telegram",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    64743,
+    "99.86.0.100",
+    443,
+    "TLS",
+    "TikTok",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    57808,
+    "35.186.224.47",
+    443,
+    "TLS",
+    "Spotify",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52035,
+    "192.0.78.24",
+    443,
+    "TLS",
+    "Cloudflare",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    51907,
+    "13.107.42.14",
+    443,
+    "TLS",
+    "Microsoft",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49226,
+    "17.253.144.10",
+    443,
+    "TLS",
+    "Apple",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    59815,
+    "157.240.22.54",
+    443,
+    "TLS",
+    "WhatsApp",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    60122,
+    "203.0.113.77",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    53531,
+    "157.240.1.35",
+    443,
+    "TLS",
+    "Facebook",
+    "inferred",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49627,
+    "93.184.216.34",
+    80,
+    "HTTP",
+    "Example / Test",
+    "confirmed",
+    "CLOSED",
+    6,
+    4
+   ],
+   [
+    "192.168.1.100",
+    59358,
+    "185.199.108.153",
+    80,
+    "HTTP",
+    "",
+    "unknown",
+    "CLOSED",
+    6,
+    4
+   ],
+   [
+    "192.168.1.50",
+    65481,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    61590,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    59041,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    62348,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    62659,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    4660,
+    "1.1.1.1",
+    4660,
+    "Unknown",
+    "",
+    "unknown",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    1,
+    "1.1.1.1",
+    1,
+    "Unknown",
+    "",
+    "unknown",
+    "-",
+    1,
+    0
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 312,
+  "packets_with_warnings": 0,
+  "protocols": {
+   "ARP": 2,
+   "DNS": 16,
+   "HTTP": 20,
+   "ICMP": 3,
+   "TLS": 271
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 19,
+  "tls_encrypted_client_hello": 1,
+  "truncated_packets": 0,
+  "unique_addresses": 25,
+  "warnings": {}
+ },
+ "basic_dpi_be.pcap": {
+  "applications": {
+   "Amazon": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Apple": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Cloudflare": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Discord": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Example / Test": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 12
+   },
+   "Facebook": {
+    "confirmed": 1,
+    "flows": 3,
+    "inferred": 2,
+    "packets": 30
+   },
+   "GitHub": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Google": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Instagram": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Microsoft": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Netflix": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Spotify": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Telegram": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "TikTok": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "WhatsApp": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "X (Twitter)": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "YouTube": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Zoom": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "unknown": {
+    "confirmed": 0,
+    "flows": 8,
+    "inferred": 0,
+    "packets": 33
+   }
+  },
+  "bytes": 46386,
+  "dns_queries": 8,
+  "dns_responses": 8,
+  "exit_code": 0,
+  "flows": 35,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    52466,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    55686,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "YouTube",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    58994,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Facebook",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    54108,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Instagram",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    62796,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "X (Twitter)",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    54549,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Amazon",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    61848,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Netflix",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    58915,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Example / Test",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    60321,
+    "142.250.185.206",
+    443,
+    "TLS",
+    "Google",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49617,
+    "142.250.185.110",
+    443,
+    "TLS",
+    "YouTube",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    54254,
+    "157.240.1.35",
+    443,
+    "TLS",
+    "Facebook",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    56630,
+    "157.240.1.174",
+    443,
+    "TLS",
+    "Instagram",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    59485,
+    "104.244.42.65",
+    443,
+    "TLS",
+    "X (Twitter)",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49657,
+    "52.94.236.248",
+    443,
+    "TLS",
+    "Amazon",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    53818,
+    "23.52.167.61",
+    443,
+    "TLS",
+    "Netflix",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52573,
+    "140.82.114.4",
+    443,
+    "TLS",
+    "GitHub",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    63397,
+    "104.16.85.20",
+    443,
+    "TLS",
+    "Discord",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    63198,
+    "35.186.224.25",
+    443,
+    "TLS",
+    "Zoom",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52199,
+    "35.186.227.140",
+    443,
+    "TLS",
+    "Telegram",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    64743,
+    "99.86.0.100",
+    443,
+    "TLS",
+    "TikTok",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    57808,
+    "35.186.224.47",
+    443,
+    "TLS",
+    "Spotify",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52035,
+    "192.0.78.24",
+    443,
+    "TLS",
+    "Cloudflare",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    51907,
+    "13.107.42.14",
+    443,
+    "TLS",
+    "Microsoft",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49226,
+    "17.253.144.10",
+    443,
+    "TLS",
+    "Apple",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    59815,
+    "157.240.22.54",
+    443,
+    "TLS",
+    "WhatsApp",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    60122,
+    "203.0.113.77",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    53531,
+    "157.240.1.35",
+    443,
+    "TLS",
+    "Facebook",
+    "inferred",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49627,
+    "93.184.216.34",
+    80,
+    "HTTP",
+    "Example / Test",
+    "confirmed",
+    "CLOSED",
+    6,
+    4
+   ],
+   [
+    "192.168.1.100",
+    59358,
+    "185.199.108.153",
+    80,
+    "HTTP",
+    "",
+    "unknown",
+    "CLOSED",
+    6,
+    4
+   ],
+   [
+    "192.168.1.50",
+    65481,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    61590,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    59041,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    62348,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    62659,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    4660,
+    "1.1.1.1",
+    4660,
+    "Unknown",
+    "",
+    "unknown",
+    "-",
+    1,
+    1
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 311,
+  "packets_with_warnings": 0,
+  "protocols": {
+   "ARP": 2,
+   "DNS": 16,
+   "HTTP": 20,
+   "ICMP": 2,
+   "TLS": 271
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 19,
+  "tls_encrypted_client_hello": 1,
+  "truncated_packets": 0,
+  "unique_addresses": 25,
+  "warnings": {}
+ },
+ "basic_dpi_be.pcapng": {
+  "applications": {
+   "Amazon": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Apple": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Cloudflare": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Discord": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Example / Test": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 12
+   },
+   "Facebook": {
+    "confirmed": 1,
+    "flows": 3,
+    "inferred": 2,
+    "packets": 30
+   },
+   "GitHub": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Google": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Instagram": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Microsoft": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Netflix": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Spotify": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Telegram": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "TikTok": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "WhatsApp": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "X (Twitter)": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "YouTube": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Zoom": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "unknown": {
+    "confirmed": 0,
+    "flows": 8,
+    "inferred": 0,
+    "packets": 33
+   }
+  },
+  "bytes": 46386,
+  "dns_queries": 8,
+  "dns_responses": 8,
+  "exit_code": 0,
+  "flows": 35,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    52466,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    55686,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "YouTube",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    58994,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Facebook",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    54108,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Instagram",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    62796,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "X (Twitter)",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    54549,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Amazon",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    61848,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Netflix",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    58915,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Example / Test",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    60321,
+    "142.250.185.206",
+    443,
+    "TLS",
+    "Google",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49617,
+    "142.250.185.110",
+    443,
+    "TLS",
+    "YouTube",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    54254,
+    "157.240.1.35",
+    443,
+    "TLS",
+    "Facebook",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    56630,
+    "157.240.1.174",
+    443,
+    "TLS",
+    "Instagram",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    59485,
+    "104.244.42.65",
+    443,
+    "TLS",
+    "X (Twitter)",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49657,
+    "52.94.236.248",
+    443,
+    "TLS",
+    "Amazon",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    53818,
+    "23.52.167.61",
+    443,
+    "TLS",
+    "Netflix",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52573,
+    "140.82.114.4",
+    443,
+    "TLS",
+    "GitHub",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    63397,
+    "104.16.85.20",
+    443,
+    "TLS",
+    "Discord",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    63198,
+    "35.186.224.25",
+    443,
+    "TLS",
+    "Zoom",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52199,
+    "35.186.227.140",
+    443,
+    "TLS",
+    "Telegram",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    64743,
+    "99.86.0.100",
+    443,
+    "TLS",
+    "TikTok",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    57808,
+    "35.186.224.47",
+    443,
+    "TLS",
+    "Spotify",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52035,
+    "192.0.78.24",
+    443,
+    "TLS",
+    "Cloudflare",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    51907,
+    "13.107.42.14",
+    443,
+    "TLS",
+    "Microsoft",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49226,
+    "17.253.144.10",
+    443,
+    "TLS",
+    "Apple",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    59815,
+    "157.240.22.54",
+    443,
+    "TLS",
+    "WhatsApp",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    60122,
+    "203.0.113.77",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    53531,
+    "157.240.1.35",
+    443,
+    "TLS",
+    "Facebook",
+    "inferred",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49627,
+    "93.184.216.34",
+    80,
+    "HTTP",
+    "Example / Test",
+    "confirmed",
+    "CLOSED",
+    6,
+    4
+   ],
+   [
+    "192.168.1.100",
+    59358,
+    "185.199.108.153",
+    80,
+    "HTTP",
+    "",
+    "unknown",
+    "CLOSED",
+    6,
+    4
+   ],
+   [
+    "192.168.1.50",
+    65481,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    61590,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    59041,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    62348,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    62659,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    4660,
+    "1.1.1.1",
+    4660,
+    "Unknown",
+    "",
+    "unknown",
+    "-",
+    1,
+    1
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 311,
+  "packets_with_warnings": 0,
+  "protocols": {
+   "ARP": 2,
+   "DNS": 16,
+   "HTTP": 20,
+   "ICMP": 2,
+   "TLS": 271
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 19,
+  "tls_encrypted_client_hello": 1,
+  "truncated_packets": 0,
+  "unique_addresses": 25,
+  "warnings": {}
+ },
+ "basic_dpi_ns.pcap": {
+  "applications": {
+   "Amazon": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Apple": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Cloudflare": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Discord": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Example / Test": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 12
+   },
+   "Facebook": {
+    "confirmed": 1,
+    "flows": 3,
+    "inferred": 2,
+    "packets": 30
+   },
+   "GitHub": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Google": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Instagram": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Microsoft": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Netflix": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Spotify": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Telegram": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "TikTok": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "WhatsApp": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "X (Twitter)": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "YouTube": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Zoom": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "unknown": {
+    "confirmed": 0,
+    "flows": 8,
+    "inferred": 0,
+    "packets": 33
+   }
+  },
+  "bytes": 46386,
+  "dns_queries": 8,
+  "dns_responses": 8,
+  "exit_code": 0,
+  "flows": 35,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    52466,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    55686,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "YouTube",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    58994,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Facebook",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    54108,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Instagram",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    62796,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "X (Twitter)",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    54549,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Amazon",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    61848,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Netflix",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    58915,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Example / Test",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    60321,
+    "142.250.185.206",
+    443,
+    "TLS",
+    "Google",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49617,
+    "142.250.185.110",
+    443,
+    "TLS",
+    "YouTube",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    54254,
+    "157.240.1.35",
+    443,
+    "TLS",
+    "Facebook",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    56630,
+    "157.240.1.174",
+    443,
+    "TLS",
+    "Instagram",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    59485,
+    "104.244.42.65",
+    443,
+    "TLS",
+    "X (Twitter)",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49657,
+    "52.94.236.248",
+    443,
+    "TLS",
+    "Amazon",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    53818,
+    "23.52.167.61",
+    443,
+    "TLS",
+    "Netflix",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52573,
+    "140.82.114.4",
+    443,
+    "TLS",
+    "GitHub",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    63397,
+    "104.16.85.20",
+    443,
+    "TLS",
+    "Discord",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    63198,
+    "35.186.224.25",
+    443,
+    "TLS",
+    "Zoom",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52199,
+    "35.186.227.140",
+    443,
+    "TLS",
+    "Telegram",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    64743,
+    "99.86.0.100",
+    443,
+    "TLS",
+    "TikTok",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    57808,
+    "35.186.224.47",
+    443,
+    "TLS",
+    "Spotify",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52035,
+    "192.0.78.24",
+    443,
+    "TLS",
+    "Cloudflare",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    51907,
+    "13.107.42.14",
+    443,
+    "TLS",
+    "Microsoft",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49226,
+    "17.253.144.10",
+    443,
+    "TLS",
+    "Apple",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    59815,
+    "157.240.22.54",
+    443,
+    "TLS",
+    "WhatsApp",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    60122,
+    "203.0.113.77",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    53531,
+    "157.240.1.35",
+    443,
+    "TLS",
+    "Facebook",
+    "inferred",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49627,
+    "93.184.216.34",
+    80,
+    "HTTP",
+    "Example / Test",
+    "confirmed",
+    "CLOSED",
+    6,
+    4
+   ],
+   [
+    "192.168.1.100",
+    59358,
+    "185.199.108.153",
+    80,
+    "HTTP",
+    "",
+    "unknown",
+    "CLOSED",
+    6,
+    4
+   ],
+   [
+    "192.168.1.50",
+    65481,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    61590,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    59041,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    62348,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    62659,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    4660,
+    "1.1.1.1",
+    4660,
+    "Unknown",
+    "",
+    "unknown",
+    "-",
+    1,
+    1
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 311,
+  "packets_with_warnings": 0,
+  "protocols": {
+   "ARP": 2,
+   "DNS": 16,
+   "HTTP": 20,
+   "ICMP": 2,
+   "TLS": 271
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 19,
+  "tls_encrypted_client_hello": 1,
+  "truncated_packets": 0,
+  "unique_addresses": 25,
+  "warnings": {}
+ },
+ "corrupt_length.pcap": {
+  "applications": {
+   "Google": {
+    "confirmed": 0,
+    "flows": 1,
+    "inferred": 1,
+    "packets": 1
+   }
+  },
+  "bytes": 74,
+  "dns_queries": 1,
+  "dns_responses": 0,
+  "exit_code": 0,
+  "flows": 1,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    52466,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    0
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 1,
+  "packets_with_warnings": 0,
+  "protocols": {
+   "DNS": 1
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 0,
+  "tls_encrypted_client_hello": 0,
+  "truncated_packets": 0,
+  "unique_addresses": 2,
+  "warnings": {}
+ },
+ "empty.pcap": {
+  "applications": {},
+  "bytes": 0,
+  "dns_queries": 0,
+  "dns_responses": 0,
+  "exit_code": 0,
+  "flows": 0,
+  "flows_detail": [],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 0,
+  "packets_with_warnings": 0,
+  "protocols": {},
+  "retransmissions": 0,
+  "tls_client_hellos": 0,
+  "tls_encrypted_client_hello": 0,
+  "truncated_packets": 0,
+  "unique_addresses": 0,
+  "warnings": {}
+ },
+ "fragments.pcap": {
+  "applications": {
+   "unknown": {
+    "confirmed": 0,
+    "flows": 2,
+    "inferred": 0,
+    "packets": 4
+   }
+  },
+  "bytes": 2644,
+  "dns_queries": 0,
+  "dns_responses": 0,
+  "exit_code": 0,
+  "flows": 2,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    40000,
+    "10.0.0.9",
+    9000,
+    "Unknown",
+    "",
+    "unknown",
+    "-",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    0,
+    "10.0.0.9",
+    0,
+    "Unknown",
+    "",
+    "unknown",
+    "-",
+    3,
+    0
+   ]
+  ],
+  "fragments": 4,
+  "out_of_order": 0,
+  "packets": 4,
+  "packets_with_warnings": 4,
+  "protocols": {
+   "IPv4": 3,
+   "UDP": 1
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 0,
+  "tls_encrypted_client_hello": 0,
+  "truncated_packets": 0,
+  "unique_addresses": 2,
+  "warnings": {
+   "bad-total-length": 1,
+   "ip-fragment": 4
+  }
+ },
+ "garbage.pcap": {
+  "exit_code": 3
+ },
+ "ipv6_mixed.pcap": {
+  "applications": {
+   "Google": {
+    "confirmed": 1,
+    "flows": 6,
+    "inferred": 5,
+    "packets": 21
+   }
+  },
+  "bytes": 4365,
+  "dns_queries": 1,
+  "dns_responses": 1,
+  "exit_code": 0,
+  "flows": 6,
+  "flows_detail": [
+   [
+    "2001:db8:1::100",
+    51000,
+    "2a00:1450:4001:80b::200e",
+    443,
+    "TLS",
+    "Google",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "2001:db8:1::100",
+    52000,
+    "2001:4860:4860::8888",
+    53,
+    "DNS",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "2001:db8:1::100",
+    7,
+    "2a00:1450:4001:80b::200e",
+    7,
+    "Unknown",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "2001:db8:1::100",
+    53001,
+    "2a00:1450:4001:80b::200e",
+    9999,
+    "Unknown",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    0
+   ],
+   [
+    "2001:db8:1::100",
+    53002,
+    "2a00:1450:4001:80b::200e",
+    9998,
+    "Unknown",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    0
+   ],
+   [
+    "2001:db8:1::100",
+    0,
+    "2a00:1450:4001:80b::200e",
+    0,
+    "Unknown",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    0
+   ]
+  ],
+  "fragments": 2,
+  "out_of_order": 0,
+  "packets": 21,
+  "packets_with_warnings": 2,
+  "protocols": {
+   "DNS": 2,
+   "ICMPv6": 2,
+   "IPv6": 1,
+   "TLS": 14,
+   "UDP": 2
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 1,
+  "tls_encrypted_client_hello": 0,
+  "truncated_packets": 0,
+  "unique_addresses": 3,
+  "warnings": {
+   "bad-total-length": 1,
+   "ip-fragment": 2
+  }
+ },
+ "linux_sll.pcap": {
+  "applications": {
+   "Example / Test": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 4
+   }
+  },
+  "bytes": 300,
+  "dns_queries": 0,
+  "dns_responses": 0,
+  "exit_code": 0,
+  "flows": 1,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    50500,
+    "93.184.216.34",
+    80,
+    "HTTP",
+    "Example / Test",
+    "confirmed",
+    "ESTABLISHED",
+    3,
+    1
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 4,
+  "packets_with_warnings": 0,
+  "protocols": {
+   "HTTP": 4
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 0,
+  "tls_encrypted_client_hello": 0,
+  "truncated_packets": 0,
+  "unique_addresses": 2,
+  "warnings": {}
+ },
+ "malformed.pcap": {
+  "applications": {
+   "unknown": {
+    "confirmed": 0,
+    "flows": 9,
+    "inferred": 0,
+    "packets": 22
+   }
+  },
+  "bytes": 4294988412,
+  "dns_queries": 0,
+  "dns_responses": 0,
+  "exit_code": 0,
+  "flows": 9,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    1,
+    "10.1.1.1",
+    2,
+    "Unknown",
+    "",
+    "unknown",
+    "SYN_SENT",
+    6,
+    0
+   ],
+   [
+    "192.168.1.100",
+    0,
+    "10.1.1.1",
+    0,
+    "Unknown",
+    "",
+    "unknown",
+    "-",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    1,
+    "10.1.1.1",
+    2,
+    "Unknown",
+    "",
+    "unknown",
+    "-",
+    2,
+    0
+   ],
+   [
+    "192.168.1.100",
+    4000,
+    "10.1.1.1",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "MID_STREAM",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    4001,
+    "10.1.1.1",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "MID_STREAM",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    4002,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "",
+    "unknown",
+    "-",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    4003,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "",
+    "unknown",
+    "-",
+    1,
+    0
+   ],
+   [
+    "2001:db8::1",
+    0,
+    "2001:db8::2",
+    0,
+    "Unknown",
+    "",
+    "unknown",
+    "-",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    4004,
+    "93.184.216.34",
+    80,
+    "HTTP",
+    "",
+    "unknown",
+    "MID_STREAM",
+    1,
+    0
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 22,
+  "packets_with_warnings": 17,
+  "protocols": {
+   "ARP": 1,
+   "DNS": 2,
+   "Ethernet": 4,
+   "HTTP": 1,
+   "IPv4": 2,
+   "IPv6": 1,
+   "TCP": 7,
+   "TLS": 2,
+   "UDP": 2
+  },
+  "retransmissions": 5,
+  "tls_client_hellos": 2,
+  "tls_encrypted_client_hello": 0,
+  "truncated_packets": 1,
+  "unique_addresses": 6,
+  "warnings": {
+   "bad-checksum": 2,
+   "bad-header-length": 2,
+   "bad-total-length": 4,
+   "bad-version": 1,
+   "truncated-capture": 1,
+   "truncated-header": 6,
+   "unknown-ethertype": 1
+  }
+ },
+ "misc_protocols.pcap": {
+  "applications": {
+   "Example / Test": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 16
+   },
+   "Wikipedia": {
+    "confirmed": 0,
+    "flows": 1,
+    "inferred": 1,
+    "packets": 10
+   },
+   "unknown": {
+    "confirmed": 0,
+    "flows": 11,
+    "inferred": 0,
+    "packets": 85
+   }
+  },
+  "bytes": 9104,
+  "dns_queries": 2,
+  "dns_responses": 1,
+  "exit_code": 0,
+  "flows": 13,
+  "flows_detail": [
+   [
+    "0.0.0.0",
+    68,
+    "255.255.255.255",
+    67,
+    "DHCP",
+    "",
+    "unknown",
+    "-",
+    1,
+    0
+   ],
+   [
+    "192.168.1.1",
+    67,
+    "192.168.1.100",
+    68,
+    "DHCP",
+    "",
+    "unknown",
+    "-",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    50200,
+    "198.51.100.21",
+    21,
+    "FTP",
+    "",
+    "unknown",
+    "CLOSED",
+    12,
+    10
+   ],
+   [
+    "192.168.1.100",
+    50201,
+    "198.51.100.22",
+    22,
+    "SSH",
+    "",
+    "unknown",
+    "ESTABLISHED",
+    5,
+    4
+   ],
+   [
+    "192.168.1.100",
+    50202,
+    "198.51.100.25",
+    25,
+    "SMTP",
+    "",
+    "unknown",
+    "CLOSED",
+    9,
+    7
+   ],
+   [
+    "192.168.1.100",
+    50203,
+    "198.51.100.110",
+    110,
+    "POP3",
+    "",
+    "unknown",
+    "CLOSED",
+    10,
+    8
+   ],
+   [
+    "192.168.1.100",
+    50204,
+    "198.51.100.143",
+    143,
+    "IMAP",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    50300,
+    "142.250.185.206",
+    443,
+    "QUIC",
+    "",
+    "unknown",
+    "-",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    50301,
+    "162.159.200.1",
+    123,
+    "NTP",
+    "",
+    "unknown",
+    "-",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    50205,
+    "203.0.113.10",
+    80,
+    "WebSocket",
+    "Example / Test",
+    "confirmed",
+    "CLOSED",
+    9,
+    7
+   ],
+   [
+    "192.168.1.100",
+    50206,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Wikipedia",
+    "inferred",
+    "CLOSED",
+    6,
+    4
+   ],
+   [
+    "192.168.1.100",
+    5353,
+    "224.0.0.251",
+    5353,
+    "mDNS",
+    "",
+    "unknown",
+    "-",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    50302,
+    "239.255.255.250",
+    1900,
+    "SSDP",
+    "",
+    "unknown",
+    "-",
+    1,
+    0
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 111,
+  "packets_with_warnings": 0,
+  "protocols": {
+   "DHCP": 2,
+   "DNS": 10,
+   "FTP": 22,
+   "HTTP": 7,
+   "IMAP": 14,
+   "NTP": 1,
+   "POP3": 18,
+   "QUIC": 1,
+   "SMTP": 16,
+   "SSDP": 1,
+   "SSH": 9,
+   "WebSocket": 9,
+   "mDNS": 1
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 0,
+  "tls_encrypted_client_hello": 0,
+  "truncated_packets": 0,
+  "unique_addresses": 15,
+  "warnings": {}
+ },
+ "pcapng_truncated.pcapng": {
+  "applications": {
+   "Amazon": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Discord": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Example / Test": {
+    "confirmed": 0,
+    "flows": 1,
+    "inferred": 1,
+    "packets": 2
+   },
+   "Facebook": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "GitHub": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Google": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Instagram": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Netflix": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "X (Twitter)": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "YouTube": {
+    "confirmed": 1,
+    "flows": 2,
+    "inferred": 1,
+    "packets": 16
+   },
+   "Zoom": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 9
+   }
+  },
+  "bytes": 22871,
+  "dns_queries": 8,
+  "dns_responses": 8,
+  "exit_code": 0,
+  "flows": 18,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    52466,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    55686,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "YouTube",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    58994,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Facebook",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    54108,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Instagram",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    62796,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "X (Twitter)",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    54549,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Amazon",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    61848,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Netflix",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    58915,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Example / Test",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    60321,
+    "142.250.185.206",
+    443,
+    "TLS",
+    "Google",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49617,
+    "142.250.185.110",
+    443,
+    "TLS",
+    "YouTube",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    54254,
+    "157.240.1.35",
+    443,
+    "TLS",
+    "Facebook",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    56630,
+    "157.240.1.174",
+    443,
+    "TLS",
+    "Instagram",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    59485,
+    "104.244.42.65",
+    443,
+    "TLS",
+    "X (Twitter)",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49657,
+    "52.94.236.248",
+    443,
+    "TLS",
+    "Amazon",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    53818,
+    "23.52.167.61",
+    443,
+    "TLS",
+    "Netflix",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52573,
+    "140.82.114.4",
+    443,
+    "TLS",
+    "GitHub",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    63397,
+    "104.16.85.20",
+    443,
+    "TLS",
+    "Discord",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    63198,
+    "35.186.224.25",
+    443,
+    "TLS",
+    "Zoom",
+    "confirmed",
+    "ESTABLISHED",
+    5,
+    4
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 151,
+  "packets_with_warnings": 0,
+  "protocols": {
+   "DNS": 16,
+   "TLS": 135
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 10,
+  "tls_encrypted_client_hello": 0,
+  "truncated_packets": 0,
+  "unique_addresses": 12,
+  "warnings": {}
+ },
+ "raw_ip.pcap": {
+  "applications": {
+   "Apple": {
+    "confirmed": 0,
+    "flows": 2,
+    "inferred": 2,
+    "packets": 2
+   }
+  },
+  "bytes": 138,
+  "dns_queries": 2,
+  "dns_responses": 0,
+  "exit_code": 0,
+  "flows": 2,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    50600,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Apple",
+    "inferred",
+    "-",
+    1,
+    0
+   ],
+   [
+    "2001:db8::10",
+    50601,
+    "2001:4860:4860::8888",
+    53,
+    "DNS",
+    "Apple",
+    "inferred",
+    "-",
+    1,
+    0
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 2,
+  "packets_with_warnings": 0,
+  "protocols": {
+   "DNS": 2
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 0,
+  "tls_encrypted_client_hello": 0,
+  "truncated_packets": 0,
+  "unique_addresses": 4,
+  "warnings": {}
+ },
+ "sliced_96.pcap": {
+  "applications": {
+   "Amazon": {
+    "confirmed": 0,
+    "flows": 2,
+    "inferred": 2,
+    "packets": 16
+   },
+   "Example / Test": {
+    "confirmed": 0,
+    "flows": 1,
+    "inferred": 1,
+    "packets": 2
+   },
+   "Facebook": {
+    "confirmed": 0,
+    "flows": 3,
+    "inferred": 3,
+    "packets": 30
+   },
+   "Google": {
+    "confirmed": 0,
+    "flows": 2,
+    "inferred": 2,
+    "packets": 16
+   },
+   "Instagram": {
+    "confirmed": 0,
+    "flows": 2,
+    "inferred": 2,
+    "packets": 16
+   },
+   "Netflix": {
+    "confirmed": 0,
+    "flows": 1,
+    "inferred": 1,
+    "packets": 2
+   },
+   "X (Twitter)": {
+    "confirmed": 0,
+    "flows": 2,
+    "inferred": 2,
+    "packets": 16
+   },
+   "YouTube": {
+    "confirmed": 0,
+    "flows": 2,
+    "inferred": 2,
+    "packets": 16
+   },
+   "unknown": {
+    "confirmed": 0,
+    "flows": 20,
+    "inferred": 0,
+    "packets": 197
+   }
+  },
+  "bytes": 46386,
+  "dns_queries": 8,
+  "dns_responses": 8,
+  "exit_code": 0,
+  "flows": 35,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    52466,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    55686,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "YouTube",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    58994,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Facebook",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    54108,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Instagram",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    62796,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "X (Twitter)",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    54549,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Amazon",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    61848,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Netflix",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    58915,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Example / Test",
+    "inferred",
+    "-",
+    1,
+    1
+   ],
+   [
+    "192.168.1.100",
+    60321,
+    "142.250.185.206",
+    443,
+    "TLS",
+    "Google",
+    "inferred",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49617,
+    "142.250.185.110",
+    443,
+    "TLS",
+    "YouTube",
+    "inferred",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    54254,
+    "157.240.1.35",
+    443,
+    "TLS",
+    "Facebook",
+    "inferred",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    56630,
+    "157.240.1.174",
+    443,
+    "TLS",
+    "Instagram",
+    "inferred",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    59485,
+    "104.244.42.65",
+    443,
+    "TLS",
+    "X (Twitter)",
+    "inferred",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49657,
+    "52.94.236.248",
+    443,
+    "TLS",
+    "Amazon",
+    "inferred",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    53818,
+    "23.52.167.61",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52573,
+    "140.82.114.4",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    63397,
+    "104.16.85.20",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    63198,
+    "35.186.224.25",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52199,
+    "35.186.227.140",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    64743,
+    "99.86.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    57808,
+    "35.186.224.47",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    52035,
+    "192.0.78.24",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    51907,
+    "13.107.42.14",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49226,
+    "17.253.144.10",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    59815,
+    "157.240.22.54",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    60122,
+    "203.0.113.77",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    53531,
+    "157.240.1.35",
+    443,
+    "TLS",
+    "Facebook",
+    "inferred",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    49627,
+    "93.184.216.34",
+    80,
+    "HTTP",
+    "",
+    "unknown",
+    "CLOSED",
+    6,
+    4
+   ],
+   [
+    "192.168.1.100",
+    59358,
+    "185.199.108.153",
+    80,
+    "HTTP",
+    "",
+    "unknown",
+    "CLOSED",
+    6,
+    4
+   ],
+   [
+    "192.168.1.50",
+    65481,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    61590,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    59041,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    62348,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.50",
+    62659,
+    "172.217.0.100",
+    443,
+    "TLS",
+    "",
+    "unknown",
+    "SYN_SENT",
+    1,
+    0
+   ],
+   [
+    "192.168.1.100",
+    4660,
+    "1.1.1.1",
+    4660,
+    "Unknown",
+    "",
+    "unknown",
+    "-",
+    1,
+    1
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 311,
+  "packets_with_warnings": 81,
+  "protocols": {
+   "ARP": 2,
+   "DNS": 16,
+   "HTTP": 20,
+   "ICMP": 2,
+   "TLS": 271
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 19,
+  "tls_encrypted_client_hello": 0,
+  "truncated_packets": 81,
+  "unique_addresses": 25,
+  "warnings": {
+   "truncated-capture": 81
+  }
+ },
+ "tcp_anomalies.pcap": {
+  "applications": {
+   "Example / Test": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 10
+   },
+   "YouTube": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 15
+   }
+  },
+  "bytes": 4476,
+  "dns_queries": 0,
+  "dns_responses": 0,
+  "exit_code": 0,
+  "flows": 2,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    50100,
+    "142.250.185.110",
+    443,
+    "TLS",
+    "YouTube",
+    "confirmed",
+    "RESET",
+    9,
+    6
+   ],
+   [
+    "192.168.1.100",
+    50101,
+    "93.184.216.34",
+    80,
+    "HTTP",
+    "Example / Test",
+    "confirmed",
+    "CLOSED",
+    6,
+    4
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 2,
+  "packets": 25,
+  "packets_with_warnings": 0,
+  "protocols": {
+   "HTTP": 10,
+   "TLS": 15
+  },
+  "retransmissions": 1,
+  "tls_client_hellos": 1,
+  "tls_encrypted_client_hello": 0,
+  "truncated_packets": 0,
+  "unique_addresses": 3,
+  "warnings": {}
+ },
+ "truncated.pcap": {
+  "applications": {
+   "Google": {
+    "confirmed": 0,
+    "flows": 1,
+    "inferred": 1,
+    "packets": 1
+   }
+  },
+  "bytes": 74,
+  "dns_queries": 1,
+  "dns_responses": 0,
+  "exit_code": 0,
+  "flows": 1,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    52466,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    0
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 1,
+  "packets_with_warnings": 0,
+  "protocols": {
+   "DNS": 1
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 0,
+  "tls_encrypted_client_hello": 0,
+  "truncated_packets": 0,
+  "unique_addresses": 2,
+  "warnings": {}
+ },
+ "truncated_header.pcap": {
+  "applications": {
+   "Google": {
+    "confirmed": 0,
+    "flows": 1,
+    "inferred": 1,
+    "packets": 1
+   }
+  },
+  "bytes": 74,
+  "dns_queries": 1,
+  "dns_responses": 0,
+  "exit_code": 0,
+  "flows": 1,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    52466,
+    "8.8.8.8",
+    53,
+    "DNS",
+    "Google",
+    "inferred",
+    "-",
+    1,
+    0
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 1,
+  "packets_with_warnings": 0,
+  "protocols": {
+   "DNS": 1
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 0,
+  "tls_encrypted_client_hello": 0,
+  "truncated_packets": 0,
+  "unique_addresses": 2,
+  "warnings": {}
+ },
+ "vlan.pcap": {
+  "applications": {
+   "GitHub": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   },
+   "Google": {
+    "confirmed": 1,
+    "flows": 1,
+    "inferred": 0,
+    "packets": 14
+   }
+  },
+  "bytes": 4000,
+  "dns_queries": 0,
+  "dns_responses": 0,
+  "exit_code": 0,
+  "flows": 2,
+  "flows_detail": [
+   [
+    "192.168.1.100",
+    50400,
+    "142.250.185.206",
+    443,
+    "TLS",
+    "Google",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ],
+   [
+    "192.168.1.100",
+    50401,
+    "140.82.114.4",
+    443,
+    "TLS",
+    "GitHub",
+    "confirmed",
+    "CLOSED",
+    8,
+    6
+   ]
+  ],
+  "fragments": 0,
+  "out_of_order": 0,
+  "packets": 28,
+  "packets_with_warnings": 0,
+  "protocols": {
+   "TLS": 28
+  },
+  "retransmissions": 0,
+  "tls_client_hellos": 2,
+  "tls_encrypted_client_hello": 0,
+  "truncated_packets": 0,
+  "unique_addresses": 3,
+  "warnings": {}
+ },
+ "zero_bytes.pcap": {
+  "exit_code": 3
+ }
+}

@@ -1,0 +1,8 @@
+add_executable(packet_analyzer main.cpp)
+target_link_libraries(packet_analyzer PRIVATE apa::core)
+apa_set_warnings(packet_analyzer)
+apa_set_hardening(packet_analyzer)
+apa_set_static_runtime(packet_analyzer)
+apa_enable_sanitizers(packet_analyzer)
+set_target_properties(packet_analyzer PROPERTIES RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bin")
+install(TARGETS packet_analyzer RUNTIME DESTINATION bin)

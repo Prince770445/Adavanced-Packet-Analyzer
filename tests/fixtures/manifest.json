@@ -1,0 +1,122 @@
+{
+  "seed": 20240101,
+  "fixtures": {
+    "basic_dpi.pcap": {
+      "packets": 311,
+      "tls_client_hellos": 19,
+      "dns_queries": 8,
+      "dns_responses": 8,
+      "flows": 35
+    },
+    "basic_dpi_be.pcap": {
+      "packets": 311,
+      "tls_client_hellos": 19,
+      "dns_queries": 8,
+      "dns_responses": 8,
+      "flows": 35
+    },
+    "basic_dpi_ns.pcap": {
+      "packets": 311,
+      "tls_client_hellos": 19,
+      "dns_queries": 8,
+      "dns_responses": 8,
+      "flows": 35
+    },
+    "sliced_96.pcap": {
+      "packets": 311,
+      "tls_client_hellos": 19,
+      "dns_queries": 8,
+      "dns_responses": 8,
+      "flows": 35
+    },
+    "ipv6_mixed.pcap": {
+      "packets": 25
+    },
+    "fragments.pcap": {
+      "packets": 4,
+      "fragments": 4
+    },
+    "tcp_anomalies.pcap": {
+      "packets": 25,
+      "retransmissions": 1,
+      "out_of_order": 1
+    },
+    "malformed.pcap": {
+      "packets": 22
+    },
+    "misc_protocols.pcap": {
+      "packets": 111
+    },
+    "vlan.pcap": {
+      "packets": 28,
+      "flows": 2
+    },
+    "linux_sll.pcap": {
+      "packets": 4
+    },
+    "raw_ip.pcap": {
+      "packets": 2
+    },
+    "basic_dpi.pcapng": {
+      "packets": 312,
+      "tls_client_hellos": 19,
+      "dns_queries": 8,
+      "dns_responses": 8,
+      "flows": 35
+    },
+    "basic_dpi_be.pcapng": {
+      "packets": 311
+    },
+    "truncated.pcap": {
+      "packets": 1,
+      "status": "truncated"
+    },
+    "truncated_header.pcap": {
+      "packets": 1,
+      "status": "truncated"
+    },
+    "empty.pcap": {
+      "packets": 0
+    },
+    "zero_bytes.pcap": {
+      "packets": 0,
+      "status": "invalid"
+    },
+    "garbage.pcap": {
+      "packets": 0,
+      "status": "invalid"
+    },
+    "corrupt_length.pcap": {
+      "packets": 1,
+      "status": "corrupt"
+    },
+    "pcapng_truncated.pcapng": {
+      "packets": 0,
+      "status": "truncated"
+    }
+  },
+  "malformed_cases": [
+    "truncated Ethernet header (10 bytes)",
+    "IPv4 header with IHL=3 (shorter than minimum)",
+    "IPv4 total length larger than the frame",
+    "IPv4 total length smaller than the header",
+    "IPv4 bad header checksum",
+    "IP version field = 7",
+    "TCP data offset = 2 (header too short)",
+    "TCP options truncated (data offset beyond segment)",
+    "UDP length = 3",
+    "UDP length larger than the IP payload",
+    "TLS record length larger than the segment (needs reassembly / truncated)",
+    "TLS Client Hello with session-id length beyond the message",
+    "DNS message with a compression pointer loop",
+    "DNS label length 70 (> 63)",
+    "unknown EtherType 0x1234",
+    "zero-length packet record",
+    "VLAN tag truncated",
+    "IPv6 extension header chain truncated",
+    "ARP frame truncated",
+    "HTTP request with a 20 KB header line",
+    "TCP bad checksum",
+    "giant declared original length (orig_len = 0xFFFFFFFF) with small captured data"
+  ]
+}

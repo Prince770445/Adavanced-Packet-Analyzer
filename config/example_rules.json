@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "default_action": "allow",
+  "rules": [
+    {
+      "id": "keep-dns",
+      "name": "Always keep DNS",
+      "description": "Name resolution is kept even for blocked applications so their lookups remain visible.",
+      "enabled": true,
+      "priority": 200,
+      "action": "allow",
+      "match": {
+        "protocol": [
+          "DNS"
+        ]
+      }
+    },
+    {
+      "id": "block-youtube",
+      "name": "Block YouTube",
+      "description": "Exclude every connection classified as YouTube (TLS SNI, DNS correlation).",
+      "enabled": true,
+      "priority": 100,
+      "action": "deny",
+      "match": {
+        "application": [
+          "YouTube"
+        ]
+      }
+    },
+    {
+      "id": "block-tiktok",
+      "name": "Block TikTok domains",
+      "enabled": true,
+      "priority": 100,
+      "action": "deny",
+      "match": {
+        "domain": [
+          "*.tiktok.com",
+          "tiktokcdn.com"
+        ]
+      }
+    },
+    {
+      "id": "block-host",
+      "name": "Block a misbehaving host",
+      "enabled": true,
+      "priority": 90,
+      "action": "deny",
+      "match": {
+        "src_ip": [
+          "192.168.1.50"
+        ]
+      }
+    },
+    {
+      "id": "block-telnet",
+      "name": "Block Telnet",
+      "enabled": false,
+      "priority": 50,
+      "action": "deny",
+      "match": {
+        "protocol": [
+          "Telnet"
+        ],
+        "port": [
+          23
+        ]
+      }
+    },
+    {
+      "id": "drop-giant-downloads",
+      "name": "Exclude large inbound packets of long flows",
+      "enabled": false,
+      "priority": 10,
+      "action": "deny",
+      "match": {
+        "direction": "inbound",
+        "min_packet_size": 1200,
+        "min_duration": 30
+      }
+    }
+  ]
+}
